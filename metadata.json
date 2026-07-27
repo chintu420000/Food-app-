@@ -1,0 +1,6 @@
+{
+  "name": "Zesto Express",
+  "description": "Zesto™ – Fresh Food, Fast Delivery. Order online, track live riders, and experience taste delivered.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
